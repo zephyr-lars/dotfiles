@@ -1,0 +1,5 @@
+# configured for dotfiles (zephyr-lars)
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
