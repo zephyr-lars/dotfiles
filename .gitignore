@@ -1,0 +1,7 @@
+# local ignores - zephyr-lars
+.env.*.local
+.direnv/
+.idea/
+coverage/
+.DS_Store
+*.local
